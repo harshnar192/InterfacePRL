@@ -1,0 +1,62 @@
+[
+  {
+    "id": "warehouse-pack-standard",
+    "taskScope": "Pack a warehouse order",
+    "inputModality": "Speech",
+    "escalationState": "Standard",
+    "constraintProfile": "None",
+    "llmEngine": "mock",
+    "task": "Pack order 4421: three items, one box, ship label on table B.",
+    "taskTraits": { "complexity": "medium", "needsIDD": false }
+  },
+  {
+    "id": "warehouse-pack-escalated",
+    "taskScope": "Pack a warehouse order",
+    "inputModality": "Tablet",
+    "escalationState": "Escalated",
+    "constraintProfile": "Cognitive",
+    "llmEngine": "mock",
+    "task": "Pack order 4421 at packing station A. Worker pressed Help.",
+    "taskTraits": { "complexity": "medium", "needsIDD": true }
+  },
+  {
+    "id": "sled-assemble-standard",
+    "taskScope": "Assemble a sled",
+    "inputModality": "Gesture",
+    "escalationState": "Standard",
+    "constraintProfile": "Mobility",
+    "llmEngine": "mock",
+    "task": "Assemble sled frame at bench 3 using hex wrench from tool wall.",
+    "taskTraits": { "complexity": "high", "needsIDD": false }
+  },
+  {
+    "id": "sled-assemble-escalated",
+    "taskScope": "Assemble a sled",
+    "inputModality": "Speech",
+    "escalationState": "Escalated",
+    "constraintProfile": "Cognitive",
+    "llmEngine": "mock",
+    "task": "Assemble sled at bench 3. Worker overwhelmed on step 2.",
+    "taskTraits": { "complexity": "high", "needsIDD": true }
+  },
+  {
+    "id": "sort-packages-standard",
+    "taskScope": "Sort incoming packages",
+    "inputModality": "Speech",
+    "escalationState": "Standard",
+    "constraintProfile": "None",
+    "llmEngine": "mock",
+    "task": "Sort packages from conveyor C to zones Red, Blue, Green.",
+    "taskTraits": { "complexity": "low", "needsIDD": false }
+  },
+  {
+    "id": "label-bins-escalated",
+    "taskScope": "Label storage bins",
+    "inputModality": "Tablet",
+    "escalationState": "Escalated",
+    "constraintProfile": "Cognitive",
+    "llmEngine": "mock",
+    "task": "Apply labels A-01 through A-12 on shelf row 2 using label gun.",
+    "taskTraits": { "complexity": "medium", "needsIDD": true }
+  }
+]

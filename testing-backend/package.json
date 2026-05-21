@@ -1,0 +1,18 @@
+{
+  "name": "job-coach-testing-backend",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "eval": "node eval.js",
+    "eval:mock": "node eval.js --mock",
+    "eval:one": "node eval.js --mock --case",
+    "task:all": "node run-task-all-modes.js",
+    "task:all:mock": "node run-task-all-modes.js --mock",
+    "task:reprompt:mock": "node run-reprompt.js --mock"
+  },
+  "dependencies": {
+    "docx": "^9.0.2",
+    "dotenv": "^16.4.7"
+  }
+}
